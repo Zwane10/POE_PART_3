@@ -21,6 +21,9 @@ public class POE_PART2 {
     private static final JSONArray messageStorage = new JSONArray();
 
     public static void main(String[] args) {
+        if (!login("administrator","5678")){
+            return;
+        }
 
         while (!exit) {
 
@@ -53,7 +56,7 @@ public class POE_PART2 {
         String pass_word = JOptionPane.showInputDialog("Enter Password:");
 
         if ("administrator".equals(User_name) && "5678".equals(pass_word)) {
-            JOptionPane.showMessageDialog(null, "Login failed.");
+            JOptionPane.showMessageDialog(null, "Login successful. Welcome!");
             return true;
         } else {
             JOptionPane.showMessageDialog(null, "Login failed.");
